@@ -1,4 +1,4 @@
-# UI Proto Type
+# UI Prototype
 
 ### DATE : 2019.09.18
 
